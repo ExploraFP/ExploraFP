@@ -1,0 +1,20 @@
+{
+  "creada": "2026-11-25T09:00:00Z",
+  "dentro": "Verifactu, el sistema de facturas de Hacienda, es obligatorio para las sociedades desde el 1 de enero de 2027 y para autónomos desde el 1 de julio. Traducido: qué es, por qué las empresas buscan a gente que domine facturación y software de gestión, y qué parte de eso se pisa en Gestión Administrativa, manos a la factura.",
+  "formacion": "Gestión Administrativa",
+  "fuentes": [
+    "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/nueva-prorroga-verifactu-no-sera-obligatorio-hasta-2027-para-sociedades-y-otros-contribuyentes-2025-12-04/",
+    "https://www.eldiario.es/economia/hacienda-retrasa-ano-entrada-vigor-verifactu-nuevos-sistema-facturacion-pymes-autonomos_1_12813478.html"
+  ],
+  "funnel": "TOFU",
+  "gancho": "Creen que la administración es papeleo de siempre y que el título no cambia cómo trabajas.",
+  "id": "M202612F",
+  "mes": "2026-12",
+  "momentos": [
+    "enero"
+  ],
+  "objetivo": "autoridad",
+  "origen": "claude",
+  "subtipo": "tendencia",
+  "titular": "En 2027 cambia cómo factura cada empresa. Alguien tiene que saberlo"
+}

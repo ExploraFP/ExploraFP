@@ -1,0 +1,24 @@
+{
+  "creada": "2026-11-25T09:00:00Z",
+  "dentro": "Guía descargable con las ventanas del año: pruebas de acceso (cada comunidad convoca entre enero y abril; en 2026 Euskadi abrió en enero, el Ministerio en marzo y Canarias en abril), FP a distancia pública con entrada en enero (Cataluña: 12-18 de enero de 2027) y admisión de verano. Fechas de referencia y dónde mirar las de tu comunidad.",
+  "formacion": "",
+  "fuentes": [
+    "https://www.educacionfpydeportes.gob.es/fpadistancia/oferta-formativa/oferta-formativa-comunidades/catalunya.html",
+    "https://www.euskadi.eus/informacion/pruebas-de-acceso-a-ciclos-formativos/web01-a2hlanhz/es",
+    "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/28/2844222/gradosc.html",
+    "https://www.gobiernodecanarias.org/educacion/web/alumnado-familias/pruebas/pruebas_acceso/formacion_profesional/calendario/"
+  ],
+  "funnel": "MOFU",
+  "gancho": "Creen que a una FP te apuntas cuando quieres y que «más tarde» no cuesta nada.",
+  "id": "M202612E",
+  "mes": "2026-12",
+  "momentos": [
+    "enero",
+    "convalidar",
+    "admision"
+  ],
+  "objetivo": "leadmagnet",
+  "origen": "claude",
+  "subtipo": "tendencia",
+  "titular": "Calendario FP 2027: cuándo se abre cada puerta (y cuál no espera)"
+}

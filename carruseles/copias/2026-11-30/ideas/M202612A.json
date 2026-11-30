@@ -1,0 +1,23 @@
+{
+  "creada": "2026-11-25T09:00:00Z",
+  "dentro": "El 24 de noviembre el Gobierno aprobó el real decreto de calidad de los centros privados de FP: la FP virtual tendrá entre un 15 % y un 39 % de horas presenciales, además de las prácticas en empresa. Traducido a tu semana: qué cambia, qué falta por saber (desde qué curso se aplica y cómo se protege a quien ya está matriculado, a la espera del BOE) y cómo cuadrarlo con turnos y curro.",
+  "formacion": "",
+  "fuentes": [
+    "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261124-referencia-rueda-de-consejo-ministros.aspx",
+    "https://www.educacionfpydeportes.gob.es/prensa/actualidad/2026/09/20260928-realdecretofp.html",
+    "https://www.teleprensa.com/nacional-3/gobierno-endurece-creacion-centros-fp-privada-fija-ratios-4-ninos-1-anos-6-1-2-8-2-3/202611241413292566333.html",
+    "https://www.elespanol.com/observatorio-educacion/20260928/gobierno-acaba-fp-online-guerra-privada-exige-presencial-alumnos-profesor/1003744399700_0.html"
+  ],
+  "funnel": "MOFU",
+  "gancho": "Creen que la FP online seguirá siendo 100 % desde el sofá, o que el nuevo decreto la ha matado.",
+  "id": "M202612A",
+  "mes": "2026-12",
+  "momentos": [
+    "enero",
+    "admision"
+  ],
+  "objetivo": "informativo",
+  "origen": "claude",
+  "subtipo": "tendencia",
+  "titular": "La FP online tendrá horas presenciales: lo que sabemos y lo que no"
+}
