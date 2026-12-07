@@ -1,0 +1,24 @@
+{
+  "asunto": "",
+  "creado": "2026-11-23T12:30:55.031Z",
+  "email": {
+    "asunto_a": "",
+    "asunto_b": "",
+    "bloques": [
+      {
+        "contenido": "",
+        "tipo": "texto"
+      }
+    ],
+    "despedida": "",
+    "firma": "",
+    "pd": "",
+    "preheader": ""
+  },
+  "estado": "en_redaccion",
+  "fecha": "2026-11-25",
+  "hubspot": "",
+  "metricas": {},
+  "preheader": "",
+  "segmento": "pensarlo"
+}

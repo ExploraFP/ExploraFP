@@ -1,0 +1,21 @@
+{
+  "creada": "2026-11-25T09:00:00Z",
+  "dentro": "El Gobierno ha aprobado nuevas ratios máximas en 0-3: 4 bebés de 0-1 años, 6 de 1-2 y 8 de 2-3 por profesional. Entra en vigor el 2 de enero de 2027 y se aplica poco a poco desde el curso 2027-2028, justo cuando estarías titulándote. Qué significa (menos peques por persona = más manos en cada escuela) y qué título te deja ser una de esas manos.",
+  "formacion": "Educación Infantil",
+  "fuentes": [
+    "https://www.educacionfpydeportes.gob.es/prensa/actualidad/2026/11/20261124-ratios.html",
+    "https://www.infobae.com/espana/2026/11/24/el-gobierno-baja-las-ratios-de-la-educacion-infantil-de-ocho-a-cuatro-bebes-en-cada-aula/"
+  ],
+  "funnel": "TOFU",
+  "gancho": "Creen que en las escuelas infantiles no se va a mover nada y que el título no abre más puertas.",
+  "id": "M202612B",
+  "mes": "2026-12",
+  "momentos": [
+    "enero",
+    "admision"
+  ],
+  "objetivo": "autoridad",
+  "origen": "claude",
+  "subtipo": "tendencia",
+  "titular": "Menos peques por aula en 0-3: lo que cambia si estudias Infantil"
+}
